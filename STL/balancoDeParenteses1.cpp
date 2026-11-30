@@ -26,14 +26,10 @@ int main () {
     ios_base::sync_with_stdio(false);
     cin.tie(NULL);
 
-    int n;
+
     string str;
-    cin >> n;
-    cin.ignore();
-    for(int i = 0; i < n; i++)
+    while(getline(cin, str))
     {
-        getline(cin, str);
-        cin >> str;
         if(verificaParenteses(str)) cout << "correct\n";
         else cout << "incorrect\n";
     }
